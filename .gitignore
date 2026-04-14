@@ -9,5 +9,5 @@ env/
 .env/
 
 # Add lab/workers/.env to .gitignore
-lab/workers/.env
+workers/.env
 
