@@ -1,0 +1,13 @@
+.DS_Store
+*.swp
+*~
+
+# Python virtual environments
+venv/
+.venv/
+env/
+.env/
+
+# Add lab/workers/.env to .gitignore
+lab/workers/.env
+
